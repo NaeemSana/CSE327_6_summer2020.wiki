@@ -76,4 +76,4 @@ internet connection will good.
 •Maintainability: The admin panel will maintain the server for the better services.They always try
 to update it.
 •Availability: Our site will available to store the user request and give them different services according
-to their request.* 1. 
+to their request.
